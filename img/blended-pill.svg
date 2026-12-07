@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="100 100 824 824">
+  <defs>
+    <linearGradient id="wallpaper" gradientUnits="userSpaceOnUse" x1="0" y1="430" x2="0" y2="924">
+      <stop offset="0" stop-color="#7aa2f7"/>
+      <stop offset=".5" stop-color="#bb9af7"/>
+      <stop offset="1" stop-color="#f7768e"/>
+    </linearGradient>
+    <clipPath id="body"><rect x="100" y="100" width="824" height="824" rx="185"/></clipPath>
+  </defs>
+  <g clip-path="url(#body)">
+    <!-- Wallpaper: the website demo's sky over two ridges, in Tokyo Night colours -->
+    <rect x="100" y="430" width="824" height="494" fill="url(#wallpaper)"/>
+    <polygon points="100,759.4 257.9,657.3 628.6,782.5 924,677 924,924 100,924" fill="#3d59a1"/>
+    <polygon points="100,838.5 367.7,802.2 683.5,864.8 924,833.5 924,924 100,924" fill="#292e42"/>
+    <!-- Black menu bar, and the rounded corners under it -->
+    <rect x="100" y="100" width="824" height="330"/>
+    <path d="M100 427H196V430C142.98 430 100 472.98 100 526ZM924 427H828V430C881.02 430 924 472.98 924 526Z"/>
+    <!-- The island, hidden in the black: only a faint blue tint gives it away -->
+    <g fill="none" stroke="#7aa2f7">
+      <rect x="348" y="188" width="328" height="168" rx="84" stroke-opacity=".04" stroke-width="60"/>
+      <rect x="348" y="188" width="328" height="168" rx="84" stroke-opacity=".05" stroke-width="40"/>
+      <rect x="348" y="188" width="328" height="168" rx="84" stroke-opacity=".08" stroke-width="24"/>
+      <rect x="348" y="188" width="328" height="168" rx="84" stroke-opacity=".12" stroke-width="12"/>
+    </g>
+    <rect x="348" y="188" width="328" height="168" rx="84" stroke="#7aa2f7" stroke-opacity=".34" stroke-width="4"/>
+    <circle cx="592" cy="272" r="24" fill="#394b70" fill-opacity=".5"/>
+    <circle cx="598.5" cy="263.5" r="6.5" fill="#3d59a1"/>
+    <!-- Hairline edge, so the black top shows on dark backgrounds -->
+    <rect x="102" y="102" width="820" height="820" rx="183" fill="none" stroke="#c0caf5" stroke-opacity=".18" stroke-width="4"/>
+  </g>
+</svg>
