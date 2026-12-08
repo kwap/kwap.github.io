@@ -1,1 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" fill="#cdfa3c"/><g fill="#0d0d0d" transform="translate(12.78 53.00) scale(0.0636 -0.0636)"><path transform="translate(0 0)" d="M20 0V660H174V362Q191 387 204 416Q216 444 225 480Q234 515 240 560Q246 604 250 660H421Q418 604 406 553Q395 502 374 459Q352 416 320 382Q289 349 246 327V320Q278 319 305 313Q332 307 352 292Q373 278 386 250Q399 222 403 177L421 0H261L252 121Q248 178 241 209Q234 240 220 252Q206 264 182 264H174V0Z"/><path transform="translate(434 0)" d="M85 -13Q48 -13 29 10Q10 32 10 77Q10 123 29 146Q47 168 85 168Q123 168 142 146Q160 123 160 77Q160 -13 85 -13Z"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<defs><clipPath id="card"><rect width="64" height="64" rx="14"/></clipPath></defs>
+<g clip-path="url(#card)">
+<rect width="64" height="64" fill="#ff9d0a"/>
+<path d="M32 32L91.4 23.6L91.6 39.3zM32 32L87.6 54.5L79.9 68.1zM32 32L68.9 79.3L55.4 87.2zM32 32L40.4 91.4L24.7 91.6zM32 32L9.5 87.6L-4.1 79.9zM32 32L-15.3 68.9L-23.2 55.4zM32 32L-27.4 40.4L-27.6 24.7zM32 32L-23.6 9.5L-15.9 -4.1zM32 32L-4.9 -15.3L8.6 -23.2zM32 32L23.6 -27.4L39.3 -27.6zM32 32L54.5 -23.6L68.1 -15.9zM32 32L79.3 -4.9L87.2 8.6z" fill="#ffd43b"/>
+<g transform="translate(14.92 11.26) scale(1.22) skewX(-10)"><path d="M0 0h11v12L21 0h13L20 16l14 18H21.500L13.500 22.500 11 25.500V34H0z" transform="translate(3.5 3)" fill="#e0284f"/><path d="M0 0h11v12L21 0h13L20 16l14 18H21.500L13.500 22.500 11 25.500V34H0z" fill="#ffffff" stroke="#6d0d2c" stroke-width="1.8"/></g>
+</g>
+</svg>
